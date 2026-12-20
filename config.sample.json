@@ -1,0 +1,58 @@
+[
+  {
+    "identifier": "customer",
+    "file_name": "sample_data/customer.txt",
+    "file_ext": "txt",
+    "compression": null,
+    "read_args": {"delim": ",", "header": true, "skip": 2},
+    "write_args": {"delim": ",", "header": true, "compression": null},
+    "schema": {"customer_id": "int", "npwp": "int"},
+    "columns": [
+      {"column_name": "email", "column_type": "string", "masking_type": "xxxxxx"},
+      {"column_name": "first_name", "column_type": "string", "masking_type": "uuid"},
+      {"column_name": "npwp", "column_type": "int", "masking_type": "number"},
+      {"column_name": "deal_id", "column_type": "string", "masking_type": "regex|DEAL_[A-Z]{2}_[0-9]{9}"}
+    ]
+  },
+  {
+    "identifier": "orders",
+    "file_name": "sample_data/orders.csv",
+    "file_ext": "csv",
+    "compression": null,
+    "read_args": {"delim": ",", "header": true},
+    "write_args": {"delim": ",", "header": true, "compression": null},
+    "schema": {},
+    "columns": [
+      {"column_name": "customer_name", "column_type": "string", "masking_type": "uuid"},
+      {"column_name": "email", "column_type": "string", "masking_type": "xxxxxx"},
+      {"column_name": "deal_id", "column_type": "string", "masking_type": "regex|DEAL_[A-Z]{2}_[0-9]{9}"}
+    ]
+  },
+  {
+    "identifier": "accounts",
+    "file_name": "sample_data/accounts.xlsx",
+    "file_ext": "xlsx",
+    "compression": null,
+    "read_args": {},
+    "write_args": {"delim": ",", "header": true, "compression": null},
+    "schema": {},
+    "columns": [
+      {"column_name": "customer_name", "column_type": "string", "masking_type": "uuid"},
+      {"column_name": "email", "column_type": "string", "masking_type": "xxxxxx"},
+      {"column_name": "phone", "column_type": "string", "masking_type": "regex|08[0-9]{10}"}
+    ]
+  },
+  {
+    "identifier": "transactions",
+    "file_name": "sample_data/transactions.parquet",
+    "file_ext": "parquet",
+    "compression": null,
+    "read_args": {},
+    "write_args": {},
+    "schema": {},
+    "columns": [
+      {"column_name": "customer_name", "column_type": "string", "masking_type": "uuid"},
+      {"column_name": "npwp", "column_type": "int", "masking_type": "number"}
+    ]
+  }
+]

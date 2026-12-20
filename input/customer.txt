@@ -1,0 +1,18 @@
+# export batch: 2026-07-19
+# source: crm_prod.customers
+customer_id,npwp,email,first_name,deal_id
+1001,786579303,virdi.gunawan@gmail.com,Virdi Gunawan,DEAL_AE_362950628
+1002,339670711,budi.santoso@gmail.com,Budi Santoso,DEAL_BB_734036506
+1003,553035110,siti.nurhaliza@gmail.com,Siti Nurhaliza,DEAL_AB_334760738
+1004,349817734,andi.wijaya@company.co.id,Andi Wijaya,DEAL_AD_868820204
+1005,797808098,dewi.lestari@company.co.id,Dewi Lestari,DEAL_GD_582334538
+1006,732719211,rizky.pratama@yahoo.com,Rizky Pratama,DEAL_AC_849621470
+1007,553778756,maya.sari@yahoo.com,Maya Sari,DEAL_EC_331191390
+1008,919795579,agus.salim@yahoo.com,Agus Salim,DEAL_BB_507943839
+1009,203848421,rina.kartika@yahoo.com,Rina Kartika,DEAL_FE_966647391
+1010,146654552,hendra.kusuma@company.co.id,Hendra Kusuma,DEAL_HB_506448196
+1011,184611066,virdi.gunawan@company.co.id,Virdi Gunawan,DEAL_EF_719927151
+1012,306468299,budi.santoso@company.co.id,Budi Santoso,DEAL_BA_810026086
+1013,344703907,nina.marlina@yahoo.com,Nina Marlina,DEAL_BD_208449460
+1014,508157429,fajar.ramadhan@yahoo.com,Fajar Ramadhan,DEAL_HF_274648506
+1015,497478786,siti.nurhaliza@yahoo.com,Siti Nurhaliza,DEAL_DE_853573823
