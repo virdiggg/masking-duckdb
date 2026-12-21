@@ -1,0 +1,31 @@
+# Secrets / local config
+.env
+*.key
+config.json
+
+# Runtime artifacts
+mask_cache.json
+*.duckdb
+*.duckdb.wal
+output/
+
+# Backups / archives
+*.bak
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

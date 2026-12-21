@@ -64,6 +64,8 @@ the cache is persisted to --cache-file across runs. The same source value masked
 with the same masking_type always gives the same output, in any file or run.
 """
 
+__version__ = "0.1.0"
+
 import argparse
 import hashlib
 import json
@@ -522,6 +524,7 @@ def main():
     parser.add_argument("--cache-file", default="mask_cache.json",
                         help="Path to persist the value->mask cache across runs (for cross-run consistency)")
     parser.add_argument("--verbose", action="store_true", help="Log the generated SQL queries")
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     args = parser.parse_args()
 
     if args.verbose:

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "maskingduckdb"
+dynamic = ["version"]
+description = "Config-driven field masking for CSV/TXT/Parquet/Excel files using DuckDB."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Abang Benerin" }]
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=2.0.0",
+    "polars>=2.2.0",
+    "fastexcel>=0.22.0",
+    "xlsxwriter>=3.3.7",
+    "pyarrow>=26.0.1",
+    "exrex>=0.14.0",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+mask-data = "mask_data:main"
+
+[tool.hatch.version]
+path = "mask_data.py"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["mask_data.py"]
+
+[tool.hatch.build.targets.sdist]
+include = ["mask_data.py", "config.sample.json", "LICENSE", "README.md", "CHANGELOG.md"]
