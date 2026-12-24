@@ -149,6 +149,11 @@ commit or share it.
 The version is set in one place, `__version__` in `mask_data.py`. Changes are
 recorded in [CHANGELOG.md](CHANGELOG.md).
 
+## Support
+
+If this tool is useful to you, you can support its development on
+[Saweria](https://saweria.co/virdiggg).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
